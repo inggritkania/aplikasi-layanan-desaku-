@@ -1,0 +1,29 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Layanan Desaku</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  
+  <div class="banner">
+    <h2>Selamat Datang 👋</h2>
+    <p>Pelayanan administrasi desa secara cepat dan mudah</p>
+  </div>
+
+  
+  <ion-grid>
+    <ion-row>
+      <ion-col size="6" *ngFor="let item of layanan">
+        <ion-card class="layanan-card">
+          <ion-card-content>
+            <ion-icon [name]="item.icon" class="layanan-icon"></ion-icon>
+            <p class="layanan-text">{{ item.nama }}</p>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+</ion-content>

@@ -1,0 +1,35 @@
+.banner {
+  background: linear-gradient(135deg, #3880ff, #4c8dff);
+  color: white;
+  padding: 20px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+
+  h2 {
+    margin: 0;
+    font-weight: bold;
+  }
+
+  p {
+    margin-top: 6px;
+    font-size: 14px;
+    opacity: 0.9;
+  }
+}
+
+.layanan-card {
+  text-align: center;
+  border-radius: 16px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+}
+
+.layanan-icon {
+  font-size: 36px;
+  color: var(--ion-color-primary);
+}
+
+.layanan-text {
+  margin-top: 10px;
+  font-weight: 600;
+  font-size: 14px;
+}

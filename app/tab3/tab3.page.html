@@ -1,0 +1,40 @@
+<ion-header>
+  <ion-toolbar color="tertiary">
+    <ion-title>Data Diajukan</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <!-- Pull to refresh -->
+  <ion-refresher slot="fixed" (ionRefresh)="handleRefresh($event)">
+    <ion-refresher-content></ion-refresher-content>
+  </ion-refresher>
+
+  <ion-list *ngIf="pengajuanList.length > 0; else kosong">
+    <ion-card *ngFor="let item of pengajuanList" class="ion-margin-bottom">
+      <ion-card-header>
+        <ion-card-title>{{ item.nama }}</ion-card-title>
+        <ion-badge color="success" slot="end">{{ item.status }}</ion-badge>
+      </ion-card-header>
+      <ion-card-content>
+        <p><strong>No HP:</strong> {{ item.noHp }}</p>
+        <p><strong>Alamat:</strong> {{ item.alamat }}</p>
+        <p><strong>Alasan:</strong> {{ item.alasan }}</p>
+        <p *ngIf="item.tanggal_pengajuan" class="ion-text-end">
+          <small><em>{{ item.tanggal_pengajuan }}</em></small>
+        </p>
+      </ion-card-content>
+    </ion-card>
+  </ion-list>
+
+  <ng-template #kosong>
+    <div class="ion-text-center ion-margin-top">
+      <ion-icon name="document-text-outline" style="font-size: 64px;" color="medium"></ion-icon>
+      <ion-text color="medium">
+        <h3>Belum ada data diajukan.</h3>
+        <p>Ajukan data melalui Tab 2</p>
+      </ion-text>
+    </div>
+  </ng-template>
+</ion-content>
+

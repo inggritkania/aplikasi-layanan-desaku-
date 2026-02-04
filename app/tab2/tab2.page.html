@@ -1,0 +1,31 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Ajukan Data</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <form [formGroup]="pengajuanForm" (ngSubmit)="submitForm()">
+    <ion-item>
+      <ion-label position="floating">Nama</ion-label>
+      <ion-input formControlName="nama"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">No HP</ion-label>
+      <ion-input formControlName="noHp" type="tel"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">Alamat</ion-label>
+      <ion-input formControlName="alamat"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">Alasan</ion-label>
+      <ion-input formControlName="alasan"></ion-input>
+    </ion-item>
+
+    <ion-button expand="full" type="submit" color="success" class="ion-margin-top">Ajukan</ion-button>
+  </form>
+</ion-content>
